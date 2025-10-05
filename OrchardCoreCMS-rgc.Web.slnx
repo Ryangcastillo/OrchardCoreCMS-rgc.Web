@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="OrchardCoreCMS-rgc.Web.AppHost/OrchardCoreCMS-rgc.Web.AppHost.csproj" />
+  <Project Path="OrchardCoreCMS-rgc.Web.ServiceDefaults/OrchardCoreCMS-rgc.Web.ServiceDefaults.csproj" />
+  <Project Path="OrchardCoreCMS-rgc.Web/OrchardCoreCMS-rgc.Web.csproj" />
+</Solution>

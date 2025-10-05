@@ -1,0 +1,101 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>OrchardCoreCMS_rgc.Web</RootNamespace>
+    <UserSecretsId>885c8c2c-8f80-40ed-815f-89248653d144</UserSecretsId>
+    <DockerDefaultTargetOS>Linux</DockerDefaultTargetOS>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.VisualStudio.Azure.Containers.Tools.Targets" Version="1.23.0" />
+    <PackageReference Include="OrchardCore" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.Abstractions" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.Admin" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.Admin.Abstractions" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.AdminDashboard" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.AdminMenu" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.AdminMenu.Abstractions" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.Alias" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.Apis.GraphQL" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.Apis.GraphQL.Abstractions" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.Application.Cms.Core.Targets" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.Application.Mvc.Targets" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.Application.Targets" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.Autoroute" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.BackgroundTasks" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.ContentManagement" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.ContentManagement.Abstractions" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.ContentManagement.Display" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.ContentManagement.GraphQL" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.ContentPreview" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.ContentPreview.Abstractions" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.Contents" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.Contents.Core" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.Contents.TagHelpers" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.ContentTypes" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.ContentTypes.Abstractions" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.CustomSettings" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.Data" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.Data.Abstractions" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.Deployment" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.Deployment.Abstractions" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.Deployment.Core" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.Deployment.Remote" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.DisplayManagement" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.DisplayManagement.Abstractions" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.Email.Abstractions" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.FileStorage.Abstractions" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.FileStorage.FileSystem" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.Forms" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.GitHub" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.HomeRoute" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.Html" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.Indexing.Abstractions" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.Infrastructure" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.Infrastructure.Abstractions" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.Layers" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.Lists" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.Markdown" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.Media.Abstractions" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.Media.Core" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.Menu" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.Module.Targets" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.Mvc.Core" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.Navigation" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.Navigation.Core" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.Queries" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.Queries.Abstractions" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.Recipes.Abstractions" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.Recipes.Core" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.ResourceManagement" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.ResourceManagement.Abstractions" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.Resources" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.ReverseProxy" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.Roles" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.Roles.Core" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.Scripting" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.Settings" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.Settings.Core" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.Setup" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.Setup.Abstractions" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.Setup.Core" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.Sitemaps.Abstractions" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.Templates" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.Theme.Targets" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.Themes" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.Users" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.Users.Abstractions" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.Users.Core" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.Widgets" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.Workflows" Version="2.2.0" />
+    <PackageReference Include="OrchardCore.Workflows.Abstractions" Version="2.2.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\OrchardCoreCMS-rgc.Web.ServiceDefaults\OrchardCoreCMS-rgc.Web.ServiceDefaults.csproj" />
+  </ItemGroup>
+
+</Project>
