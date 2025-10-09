@@ -28,3 +28,7 @@ FROM base AS final
 WORKDIR /app
 COPY --from=publish /app/publish .
 ENTRYPOINT ["dotnet", "OrchardCoreCMS-rgc.Web.dll"]
+
+# Do NOT set secrets here. Pass them at runtime using -e or your platform's secret manager.
+# Example:
+# docker run -e ASPNETCORE_URLS="http://*:80" -e ASPIRE_DASHBOARD_OTLP_ENDPOINT_URL="http://your-otlp-endpoint:4317" -e ASPIRE_DASHBOARD_OTLP_HTTP_ENDPOINT_URL="http://your-otlp-endpoint:4318" -e ASPNETCORE_ENVIRONMENT="Production" orchardcorecms-rgc.web
